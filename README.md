@@ -2,7 +2,7 @@
 
 Sharpen is a web-based writing and reading environment for fiction and long-form text, with particular attention to mobile editing, vertical writing and multilingual input.
 
-**[Try Sharpen](https://sharpen.workspace-926721.chatgpt.site/)** · **[Share feedback or report a bug](../../issues/new/choose)** · **[Browse existing reports](../../issues)**
+**[Try Sharpen](https://sharpen.workspace-926721.chatgpt.site/)** · **[Share feedback or report a bug](https://github.com/aadddggggjjjjjjmmmmmm-boop/sharpen-feedback/issues/new/choose)** · **[Browse existing reports](https://github.com/aadddggggjjjjjjmmmmmm-boop/sharpen-feedback/issues)**
 
 This public repository is a community feedback tracker, not the application source repository. Japanese, English and other languages are welcome.
 
@@ -22,7 +22,7 @@ Real examples and comparisons with tools you regularly use are especially helpfu
 
 シャーペンは、小説や長文の執筆・閲覧を支援するWebアプリです。スマートフォンでの編集、縦書き、多言語入力を重視しています。
 
-**[シャーペンを試す](https://sharpen.workspace-926721.chatgpt.site/)** · **[意見を送る・不具合を報告する](../../issues/new/choose)** · **[既存の報告を見る](../../issues)**
+**[シャーペンを試す](https://sharpen.workspace-926721.chatgpt.site/)** · **[意見を送る・不具合を報告する](https://github.com/aadddggggjjjjjjmmmmmm-boop/sharpen-feedback/issues/new/choose)** · **[既存の報告を見る](https://github.com/aadddggggjjjjjjmmmmmm-boop/sharpen-feedback/issues)**
 
 ここは利用者との意見交換専用の公開窓口です。アプリ本体のソースコードは掲載していません。日本語・英語以外のご意見も歓迎します。
 
